@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  width: 80%;
+  margin: auto;
+}
+
+.box {
+  background: white;
+  padding: 15px;
+  border: 2px solid #ccc;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+}
+
+.box.info {
+  background: #cce7e8;
+}
+
+.box.info.yellow {
+  background: #f9e26b;
+}
+
+.box.info.red {
+  background: #f76c6c;
+}
+
+.box img {
+  width: 100%;
+  height: auto;
+  border: 3px solid #333;
+}
